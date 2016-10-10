@@ -18,5 +18,5 @@ http://stackoverflow.com/questions/1109022/close-hide-the-android-soft-keyboard
 ### Как перейти на следующее поле
 android:imeOptions="actionNext"
 http://stackoverflow.com/q/26444429/6825904
-Про ime: https://developer.android.com/training/keyboard-input/style.html
+#### Про ime: https://developer.android.com/training/keyboard-input/style.html
 ime is called twice sometimes: https://www.google.by/search?q=onEditorAction+is+called+twice&rlz=1C1AVNE_ruBY665BY666&oq=onEditorAction+is+called+twice&aqs=chrome..69i57j0.4787j0j7&sourceid=chrome&ie=UTF-8
