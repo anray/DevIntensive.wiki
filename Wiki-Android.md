@@ -5,5 +5,8 @@
 `PRAGMA user_version`  
 _http://stackoverflow.com/a/3711985/6825904_
 
+## UI штучки
+### Как спрятать клавиатуру:
+http://stackoverflow.com/questions/1109022/close-hide-the-android-soft-keyboard
 
 
