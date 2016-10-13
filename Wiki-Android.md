@@ -23,3 +23,6 @@ ime is called twice sometimes: https://www.google.by/search?q=onEditorAction+is+
 
 ##JAVA
 Малоизвестные особенности Java: https://habrahabr.ru/post/133237/
+
+##Как добавить в приложение начальную уже заполненную БД?
+http://stackoverflow.com/questions/513084/how-to-ship-an-android-application-with-a-database
