@@ -26,3 +26,6 @@ ime is called twice sometimes: https://www.google.by/search?q=onEditorAction+is+
 
 ##Как добавить в приложение начальную уже заполненную БД?
 http://stackoverflow.com/questions/513084/how-to-ship-an-android-application-with-a-database
+
+##Coordinator layout, Toolbar scroll flags
+http://saulmm.github.io/mastering-coordinator
