@@ -21,6 +21,10 @@ http://stackoverflow.com/q/26444429/6825904
 #### Про ime: https://developer.android.com/training/keyboard-input/style.html
 ime is called twice sometimes: https://www.google.by/search?q=onEditorAction+is+called+twice&rlz=1C1AVNE_ruBY665BY666&oq=onEditorAction+is+called+twice&aqs=chrome..69i57j0.4787j0j7&sourceid=chrome&ie=UTF-8
 
+###Анимация кнопок, selector-ов
+http://chrisjenx.com/custom-selector-fade-animations/
+Еще анимация кнопок: http://trickyandroid.com/simple-ripple-reveal-elevation-tutorial/
+
 ##JAVA
 Малоизвестные особенности Java: https://habrahabr.ru/post/133237/
 
