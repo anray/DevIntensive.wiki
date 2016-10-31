@@ -6,6 +6,12 @@
 _http://stackoverflow.com/a/3711985/6825904_
 
 ## UI штучки
+### Как выровнять TextView по нижнему краю в LinearLayout:
+задать в LinearLayout
+android:baselineAligned="false"
+
+http://stackoverflow.com/a/13366783/6825904
+
 ### Как спрятать клавиатуру:
 // Check if no view has focus:
 View view = this.getCurrentFocus();
