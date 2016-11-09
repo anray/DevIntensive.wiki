@@ -43,8 +43,13 @@ http://saulmm.github.io/mastering-coordinator
 ###Loaders
 ##Как cast лоадеры
 Loader loader = getLoaderManager().getLoader(0);
+
 PatientLoader patientLoader = (PatientLoader) loader;
+
 или
+
 Loader<?> loader = getLoaderManager().getLoader(0);
+
 PatientLoader ch = (PatientLoader)loader;
+
 http://qubanshi.cc/questions/682543/why-cant-you-directly-cast-type-in-java
