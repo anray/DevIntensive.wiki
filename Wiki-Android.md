@@ -29,6 +29,7 @@ ime is called twice sometimes: https://www.google.by/search?q=onEditorAction+is+
 
 ###Анимация кнопок, selector-ов
 http://chrisjenx.com/custom-selector-fade-animations/
+https://habrahabr.ru/post/270121/
 Еще анимация кнопок: http://trickyandroid.com/simple-ripple-reveal-elevation-tutorial/
 
 ##JAVA
