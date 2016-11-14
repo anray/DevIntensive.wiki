@@ -55,3 +55,7 @@ Loader<?> loader = getLoaderManager().getLoader(0);
 PatientLoader ch = (PatientLoader)loader;
 
 http://qubanshi.cc/questions/682543/why-cant-you-directly-cast-type-in-java
+
+###Dialogs
+##Разные типы диалогов
+https://www.codeofaninja.com/2011/07/android-alertdialog-example.html
