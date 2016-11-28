@@ -62,3 +62,6 @@ https://www.codeofaninja.com/2011/07/android-alertdialog-example.html
 
 ###Ссылки про стили и дизайн
 http://stackoverflow.com/questions/23155465/in-which-ui-component-s-should-filters-and-or-sorting-be-used
+
+###ThreadPool example
+https://github.com/Polurival/ImageDownloader/blob/master/app/src/main/java/com/github/polurival/imagedownloader/data/managers/DownloadManager.java
