@@ -65,3 +65,6 @@ http://stackoverflow.com/questions/23155465/in-which-ui-component-s-should-filte
 
 ###ThreadPool example
 https://github.com/Polurival/ImageDownloader/blob/master/app/src/main/java/com/github/polurival/imagedownloader/data/managers/DownloadManager.java
+
+###Vector Drawable
+https://habrahabr.ru/company/rambler-co/blog/267073/
