@@ -2,8 +2,10 @@ https://habrahabr.ru/post/262501/
 
 Конфигурация по умолчанию, которую использует Android framework, находится по адресу 
 **SDK_HOME/tools/proguard/proguard-android.txt**
+
 Вы можете определить свои собственные правила для конфигурации ProGuard, поместив их в файл 
 **my-project/app/proguard-rules.pro**
+
 
 Если *NotFound ошибка при работе приложения: Проверьте файл **app/build/outputs/proguard/release/usage.txt** на предмет упоминания не найденного объекта. 
 Если он был переименован, его имя есть в файле **app/build/outputs/proguard/release/mapping.txt**
