@@ -21,7 +21,7 @@ https://habrahabr.ru/post/262501/
 `-keepnames class com.futurice.project.MyClass { *; }`
 
 
-My Default proguard file:
+# # My Default proguard file:
 `# Obfuscation parameters:`
 `#to keep logs readable https://www.guardsquare.com/en/proguard/manual/examples#stacktrace`
 `#-dontobfuscate`
@@ -47,7 +47,7 @@ My Default proguard file:
     `public static int e(...);`
 `}`
 
-#GREENDAO
+`#GREENDAO`
 `-keepclassmembers class * extends org.greenrobot.greendao.AbstractDao {`
 `public static java.lang.String TABLENAME;`
 `}`
@@ -57,17 +57,17 @@ My Default proguard file:
 `-dontwarn org.greenrobot.greendao.database.**`
 `# If you do not use RxJava:`
 `-dontwarn rx.**`
-#GREENDAO
+`#GREENDAO`
 
 
-#PARCELABLE
+`#PARCELABLE`
 `-keepclassmembers class * implements android.os.Parcelable {`
     `static ** CREATOR;`
 `}`
-#PARCELABLE
+`#PARCELABLE`
 
 
-#RETROFIT
+`#RETROFIT`
 `# Platform calls Class.forName on types which do not exist on Android to determine platform.`
 `-dontnote retrofit2.Platform`
 `# Platform used when running on RoboVM on iOS. Will not be used at runtime.`
@@ -83,4 +83,4 @@ My Default proguard file:
 
 `-keep class ru.deusdigital.gazpromneft.request.** { *; }`
 
-#RETROFIT
+`#RETROFIT`
