@@ -21,7 +21,7 @@ https://habrahabr.ru/post/262501/
 `-keepnames class com.futurice.project.MyClass { *; }`
 
 
- # My Default proguard file:
+# My Default proguard file:
 `# Obfuscation parameters:`
 
 `#to keep logs readable https://www.guardsquare.com/en/proguard/manual/examples#stacktrace`
@@ -54,17 +54,17 @@ https://habrahabr.ru/post/262501/
 
 `-assumenosideeffects class android.util.Log {`
 
-    `public static boolean isLoggable(java.lang.String, int);`
+    public static boolean isLoggable(java.lang.String, int);
 
-    `public static int v(...);`
+    public static int v(...);
 
-    `public static int i(...);`
+    public static int i(...);
 
-    `public static int w(...);`
+    public static int w(...);
 
-    `public static int d(...);`
+    public static int d(...);
 
-    `public static int e(...);`
+    public static int e(...);
 
 `}`
 
@@ -74,7 +74,7 @@ https://habrahabr.ru/post/262501/
 
 `-keepclassmembers class * extends org.greenrobot.greendao.AbstractDao {`
 
-`public static java.lang.String TABLENAME;`
+public static java.lang.String TABLENAME;
 
 `}`
 
