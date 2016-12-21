@@ -131,6 +131,7 @@ public static java.lang.String TABLENAME;
 
 
 `# retain request fields names`
+
 `-keep class com.example.request.** { *; }`
 
 
