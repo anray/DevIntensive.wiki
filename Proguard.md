@@ -130,8 +130,8 @@ public static java.lang.String TABLENAME;
 `-dontwarn okio.**`
 
 
-
-`-keep class ru.deusdigital.gazpromneft.request.** { *; }`
+`# retain request fields names`
+`-keep class com.example.request.** { *; }`
 
 
 `#RETROFIT`
