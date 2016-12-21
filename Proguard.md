@@ -21,66 +21,117 @@ https://habrahabr.ru/post/262501/
 `-keepnames class com.futurice.project.MyClass { *; }`
 
 
-# # My Default proguard file:
+ # My Default proguard file:
 `# Obfuscation parameters:`
+
 `#to keep logs readable https://www.guardsquare.com/en/proguard/manual/examples#stacktrace`
+
 `#-dontobfuscate`
+
 `-printmapping out.map`
 
+
 `-dontpreverify`
+
 `-repackageclasses ''`
+
  `-optimizations !code/simplification/arithmetic`
 
+
+
 `-useuniqueclassmembernames`
+
 `-renamesourcefileattribute SourceFile`
+
 `-keepattributes SourceFile,LineNumberTable,*Annotation*`
+
 `-allowaccessmodification`
 
 
+
+
 `#to cut out logs https://www.guardsquare.com/en/proguard/manual/examples#logging`
+
 `-assumenosideeffects class android.util.Log {`
+
     `public static boolean isLoggable(java.lang.String, int);`
+
     `public static int v(...);`
+
     `public static int i(...);`
+
     `public static int w(...);`
+
     `public static int d(...);`
+
     `public static int e(...);`
+
 `}`
 
+
+
 `#GREENDAO`
+
 `-keepclassmembers class * extends org.greenrobot.greendao.AbstractDao {`
+
 `public static java.lang.String TABLENAME;`
+
 `}`
+
 `-keep class **$Properties`
 
+
 `# If you do not use SQLCipher:`
+
 `-dontwarn org.greenrobot.greendao.database.**`
+
 `# If you do not use RxJava:`
+
 `-dontwarn rx.**`
+
 `#GREENDAO`
 
 
+
 `#PARCELABLE`
+
 `-keepclassmembers class * implements android.os.Parcelable {`
+
     `static ** CREATOR;`
+
 `}`
+
 `#PARCELABLE`
+
 
 
 `#RETROFIT`
+
 `# Platform calls Class.forName on types which do not exist on Android to determine platform.`
+
 `-dontnote retrofit2.Platform`
+
 `# Platform used when running on RoboVM on iOS. Will not be used at runtime.`
+
 `-dontnote retrofit2.Platform$IOS$MainThreadExecutor`
+
 `# Platform used when running on Java 8 VMs. Will not be used at runtime.`
+
 `-dontwarn retrofit2.Platform$Java8`
+
 `# Retain generic type information for use by reflection by converters and adapters.`
+
 `-keepattributes Signature`
+
 `# Retain declared checked exceptions for use by a Proxy instance.`
+
 `-keepattributes Exceptions`
+
 `-dontwarn okio.**`
 
 
+
 `-keep class ru.deusdigital.gazpromneft.request.** { *; }`
+
 
 `#RETROFIT`
