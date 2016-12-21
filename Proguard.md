@@ -14,6 +14,8 @@ https://habrahabr.ru/post/262501/
 
 `-keep class com.futurice.project.MyClass { *; }`
 
+`-keep class com.futurice.project.folfer.** { *; }` - все классы в папке
+
 Для защиты от переименования используйте опцию keepnames:
 
 `-keepnames class com.futurice.project.MyClass { *; }`
