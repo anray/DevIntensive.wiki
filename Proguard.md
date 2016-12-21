@@ -97,7 +97,7 @@ public static java.lang.String TABLENAME;
 
 `-keepclassmembers class * implements android.os.Parcelable {`
 
-    `static ** CREATOR;`
+    static ** CREATOR;
 
 `}`
 
