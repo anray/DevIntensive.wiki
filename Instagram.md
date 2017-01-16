@@ -1,0 +1,1 @@
+Нельзя передать заголовок, только фото: http://developers.instagram.com/post/125972775561/removing-pre-filled-captions-from-mobile-sharing
